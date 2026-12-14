@@ -1,14 +1,14 @@
 {
-  "version": "2.418.1",
+  "version": "2.419.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/DocPlanner/testplanner-releases/releases/download/2.418.1/tpcli_windows_amd64.zip",
-      "hash": "df1b1151374ebbce681ef05a98f05433754d55786270dd5dfe07412024edae4c",
+      "url": "https://github.com/DocPlanner/testplanner-releases/releases/download/2.419.0/tpcli_windows_amd64.zip",
+      "hash": "e5cd5adbf92559a59a943a8da4f362adb8cc66a6dfe925cf644eb23f692a1ca1",
       "bin": "tpcli.exe"
     },
     "arm64": {
-      "url": "https://github.com/DocPlanner/testplanner-releases/releases/download/2.418.1/tpcli_windows_arm64.zip",
-      "hash": "256baeebf6c7a56a560629787705cb68b5809603e1e601b502e646eaa9a89e19",
+      "url": "https://github.com/DocPlanner/testplanner-releases/releases/download/2.419.0/tpcli_windows_arm64.zip",
+      "hash": "e716d2d6485f7026a0ab04eb8814c37fb43ca08194dff382954f26eb79019ff2",
       "bin": "tpcli.exe"
     }
   },
